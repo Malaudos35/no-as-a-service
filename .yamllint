@@ -1,0 +1,20 @@
+---
+extends: default
+ignore: |
+  .venv/
+rules:
+  indentation:
+    spaces: 2
+    indent-sequences: true
+    check-multi-line-strings: false
+  line-length:
+    max: 160
+    level: warning
+    allow-non-breakable-inline-mappings: true
+  truthy:
+    allowed-values: ['true', 'false']
+    check-keys: false
+  braces:
+    max-spaces-inside: 1
+  comments: disable
+  comments-indentation: disable
